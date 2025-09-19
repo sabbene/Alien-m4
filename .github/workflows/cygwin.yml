@@ -63,7 +63,7 @@ jobs:
           ls perlversion.txt
 
       - name: Cache CPAN modules
-        uses: actions/cache@v1
+        uses: actions/cache@v4
         with:
           path: c:\cx
           key: ${{ runner.os }}-build-cygwin-${{ matrix.alien.install_type }}-${{ hashFiles('perlversion.txt') }}
