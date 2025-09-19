@@ -70,7 +70,7 @@ probe sub {
 share {
 
   plugin 'Download' => (
-    url     => 'https://ftp.gnu.org/gnu/m4',
+    url     => 'https://ftpmirror.gnu.org/gnu/m4',
     version => qr/m4-([0-9\.]+)\.tar\.gz/,
   );
 
